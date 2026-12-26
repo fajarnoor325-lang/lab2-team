@@ -1,1 +1,1 @@
-print("Hello this is lab 2");
+print("Hello this is lab 2 updated");
